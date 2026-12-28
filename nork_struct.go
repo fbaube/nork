@@ -13,12 +13,11 @@ type StringFunc func(Norker) string
 
 // LinksPtr overrides the same-named func of
 // the *Treelinks, aktho it does the same thing.
-// NOTE: Should not be necessary !
-/*
+// NOTE: It should not be necessary BUT it is !!
 func (p *Nork) LinksPtr() *TL.Treelinks {
       return p.links
 }
-*/
+
 
 // Nork is an all-weather, all-terrain tree node.
 // It adds kid node prdering on top of [Treelinks],
