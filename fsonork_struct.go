@@ -39,7 +39,7 @@ type FSONork struct {
 // func (p *FSONork) IsDir()  bool { return p.Nork.IsDir() }
 // This should check level instead. 
 func (p *FSONork)   IsRoot()  bool { return p.Nork.links.Parent() == nil }
-func (p *FSONork) IsDirlike() bool { return p.FSO.IsDirlike() }
+func (p *FSONork) IsDirlike() bool { return p.FSO.Flags.IsDirlike() }
 
 // ===========================
 //  Abs.Path and Rel.Path are

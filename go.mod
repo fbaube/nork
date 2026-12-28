@@ -3,7 +3,7 @@ module github.com/fbaube/nork
 go 1.27.3
 
 require (
-	github.com/fbaube/fileutils v0.0.0-20261228163328-6fbb07b40434
+	github.com/fbaube/fileutils v0.0.0-20261228194058-cfaacddd9eaa
 	github.com/fbaube/mlog v0.0.0-20260906153105-a92fb895decf
 	github.com/fbaube/orderednodes v0.0.0-20260519121740-0972119f7201
 	github.com/fbaube/stringutils v0.0.0-20261122143006-48df54fb07e4

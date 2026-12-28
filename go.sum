@@ -46,6 +46,8 @@ github.com/fbaube/fileutils v0.0.0-20261228163022-661d5ee7bdbc h1:6SQceAmyKnRkg+
 github.com/fbaube/fileutils v0.0.0-20261228163022-661d5ee7bdbc/go.mod h1:+pK/aMWfp8e3T+f5SZdOypLLSmvUrdOcn6Un3rKZDAo=
 github.com/fbaube/fileutils v0.0.0-20261228163328-6fbb07b40434 h1:QEgYb4im9PGN1K9z6NnESFbcB20cXjfDYS8C97ICkhU=
 github.com/fbaube/fileutils v0.0.0-20261228163328-6fbb07b40434/go.mod h1:+pK/aMWfp8e3T+f5SZdOypLLSmvUrdOcn6Un3rKZDAo=
+github.com/fbaube/fileutils v0.0.0-20261228194058-cfaacddd9eaa h1:hO/T1szA4ERtRatsg3ItXwldWQ1cefQ7VjB4ZHpboa4=
+github.com/fbaube/fileutils v0.0.0-20261228194058-cfaacddd9eaa/go.mod h1:+pK/aMWfp8e3T+f5SZdOypLLSmvUrdOcn6Un3rKZDAo=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c h1:k6VDhhlL+FI8nrBAwQDoXyPEKN+MuOtSMaDJfzwnA7E=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c/go.mod h1:WUS3tn4t+FViNsl4VOqYiV51cJNIIeMjLI9fOfm+Ug8=
 github.com/fbaube/logutils v0.0.0-20250316184850-0569e5bc6b6d h1:hH8uBNU6Vasxh9Pf3bzNdA+JFAtckHavpQf+kpmvHC8=
