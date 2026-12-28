@@ -3,7 +3,7 @@ module github.com/fbaube/nork
 go 1.27.3
 
 require (
-	github.com/fbaube/fileutils v0.0.0-20261228134136-b54aaa735454
+	github.com/fbaube/fileutils v0.0.0-20261228163328-6fbb07b40434
 	github.com/fbaube/mlog v0.0.0-20260906153105-a92fb895decf
 	github.com/fbaube/orderednodes v0.0.0-20260519121740-0972119f7201
 	github.com/fbaube/stringutils v0.0.0-20261122143006-48df54fb07e4
@@ -12,7 +12,7 @@ require (
 
 require (
 	github.com/fatih/color v1.19.0 // indirect
-	github.com/fbaube/ctoken v0.0.0-20251106121702-333021124221 // indirect
+	github.com/fbaube/ctoken v0.0.0-20261228154147-9153ef8e4a11 // indirect
 	github.com/fbaube/dsmnd v0.0.0-20261127170939-5dd10c8295e9 // indirect
 	github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c // indirect
 	github.com/fbaube/logutils v0.0.0-20250316184850-0569e5bc6b6d // indirect
