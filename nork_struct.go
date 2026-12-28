@@ -127,6 +127,6 @@ func (p *Nork) CreatPath() string { return p.creatPath }
 /*
 func (p *Nork) IsDir() bool  { return p.IsDir() }
 func (p *Nork) IsRoot() bool { return p.level == 0 }
-func (p *Nork) IsDirlike() bool { return p.IsDirlike() }
 */
+func (p *Nork) IsDirlike() bool { return p.IsDirlike() }
 
