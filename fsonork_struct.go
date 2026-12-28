@@ -49,7 +49,7 @@ func (p *FSONork) IsDirlike() bool { return p.FSO.IsDirlike() }
 // AbsFP is an absolute filepath.
 // Discussion: It is the same as rel.path, but expanded to be
 // rooted in - i.e. traced back to the root of - a filesystem.
-func (p *FSONork) AbsFP() string { return p.FSO.FPs.AbsFP }
+func (p *FSONork) AbsFP() string { return p.FSO.AbsFP() }
 // func (p *FSONork) SetAbsFP(s string) { p.FSO.FPs.AbsFP = s }
 
 // RelPath is a relative filepath.
@@ -59,7 +59,7 @@ func (p *FSONork) AbsFP() string { return p.FSO.FPs.AbsFP }
 // a local root is the highest/topmost node of a directory tree
 // imported in a single batch.) The last element of the relFP
 // is this Nork's own name/label, analagous to FP.Base(Path).
-func (p *FSONork) RelFP() string { return p.FSO.FPs.RelFP }
+func (p *FSONork) RelFP() string { return p.FSO.RelFP() }
 // func (p *FSONork) SetRelFP(s string) { p.FSO.FPs.SetRelFP = s }
 
 // ==================

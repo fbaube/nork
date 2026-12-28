@@ -1,4 +1,4 @@
-// Package nork is Nodes with ORdered Kids - a building
+// Package nork is N:odes with OR:dered K:ids - a building
 // block for hierarchical trees of nodes, where sibling 
 // nodes are ordered and keep their order.
 //
@@ -6,8 +6,8 @@
 // plus other useful hierarchy-related info like levels 
 // and paths. A Nork does not need or use Go generics.
 //
-// Node order is of course important for markup languages 
-// in general and XML mixed content in particular, while 
+// The ordering of child nodes is of course important for markup 
+// languages in general and XML mixed content in particular, while 
 // unimportant when XML is used purely for data records.
 //
 // Child nodes ("Kid"s) have an externally-defined order,

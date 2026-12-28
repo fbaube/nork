@@ -3,11 +3,11 @@ module github.com/fbaube/nork
 go 1.27.3
 
 require (
-	github.com/fbaube/fileutils v0.0.0-20261127171130-64e4f44a09ae
+	github.com/fbaube/fileutils v0.0.0-20261228134136-b54aaa735454
 	github.com/fbaube/mlog v0.0.0-20260906153105-a92fb895decf
 	github.com/fbaube/orderednodes v0.0.0-20260519121740-0972119f7201
 	github.com/fbaube/stringutils v0.0.0-20261122143006-48df54fb07e4
-	github.com/fbaube/treelinks v0.0.0-20261118084911-d73f41b3be04
+	github.com/fbaube/treelinks v0.0.0-20261224202045-17d4c2de4c33
 )
 
 require (
@@ -23,6 +23,6 @@ require (
 	github.com/mgutz/str v1.2.0 // indirect
 	github.com/nbio/xml v0.0.0-20260302224236-9f64bb3b5a9e // indirect
 	golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
